@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="description" content="A wedding invitation. Join us in celebrating a beautiful beginning.">
+  <link rel="canonical" href="https://shehwajkhan746.github.io/wedding-e-invitation/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Wedding Invitation">
+  <meta property="og:description" content="With the blessings of Allah, we invite you to celebrate our wedding.">
+  <meta property="og:url" content="https://shehwajkhan746.github.io/wedding-e-invitation/">
+  <meta property="og:image" content="https://shehwajkhan746.github.io/wedding-e-invitation/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Wedding Invitation">
+  <meta name="twitter:description" content="With the blessings of Allah, we invite you to celebrate our wedding.">
+  <meta name="twitter:image" content="https://shehwajkhan746.github.io/wedding-e-invitation/assets/og-cover.jpg">
+  <title>A Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="pattern-bg" aria-hidden="true"></div>
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Open wedding invitation">
+    <div class="envelope-intro">
+      <p class="eyebrow">A special invitation</p>
+      <h1 class="envelope-heading">You are cordially invited</h1>
+      <button class="envelope-button" id="openInvite" type="button" aria-label="Open invitation">
+        <span class="envelope"><span class="envelope-back"></span><span class="envelope-letter"><span class="letter-monogram">بِسْمِ اللَّهِ</span><span class="letter-line"></span><span class="letter-script">A beautiful beginning</span></span><span class="envelope-left"></span><span class="envelope-right"></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal" id="waxSeal">ب</span></span>
+        <span class="tap-prompt">Tap to Open Invitation</span>
+      </button>
+      <p class="envelope-small">In the name of Allah, the Most Gracious, the Most Merciful</p>
+    </div>
+  </section>
+  <main id="invitation" class="invitation is-hidden">
+    <button class="audio-toggle" id="audioToggle" type="button" aria-label="Mute background audio" hidden>♫ <span>Sound on</span></button>
+    <canvas id="petalCanvas" aria-hidden="true"></canvas>
+    <header class="hero section-shell" id="home"><div class="arch-frame"><div class="arch-inner">
+      <div class="bismillah" aria-label="Bismillah-ir-Rahman-ir-Rahim"><svg viewBox="0 0 520 94" role="img" aria-label="Bismillah-ir-Rahman-ir-Rahim"><path d="M18 72 Q260 -8 502 72" fill="none" stroke="currentColor" stroke-width="1" opacity=".35"/><text x="260" y="57" text-anchor="middle" font-size="35" fill="currentColor" font-family="serif">﷽</text></svg></div>
+      <p class="eyebrow" id="invitationIntro">With the blessings of Allah</p><p class="invited-by" id="parentsLine">Together with their families</p><p class="request-line">request the pleasure of your company at the wedding celebration of</p>
+      <h1 class="couple-names"><span id="brideName">Bride Name</span><i>&</i><span id="groomName">Groom Name</span></h1><p class="date-line" id="primaryDate">A day to remember</p><div class="gold-rule"><span>✦</span></div><p class="verse" id="quranVerse"></p><p class="verse-reference" id="verseReference"></p>
+      <div class="countdown-wrap"><p class="eyebrow">Counting down to our day</p><div class="countdown" id="countdown" aria-live="off"><div><strong id="days">--</strong><span>Days</span></div><div><strong id="hours">--</strong><span>Hours</span></div><div><strong id="minutes">--</strong><span>Minutes</span></div><div><strong id="seconds">--</strong><span>Seconds</span></div></div></div>
+      <a class="scroll-cue" href="#events"><span>Scroll for events</span><b>↓</b></a>
+    </div></div></header>
+    <section class="section-shell events-section" id="events"><div class="section-heading"><p class="eyebrow">The celebration</p><h2>Wedding festivities</h2><p>Three moments, one beautiful beginning. We would be honoured by your presence.</p></div><div class="event-layout"><div class="event-progress" id="eventProgress" aria-label="Event progress"></div><div class="event-track" id="eventTrack" aria-label="Wedding events"></div></div></section>
+    <section class="section-shell rsvp-section" id="rsvp"><div class="soft-card rsvp-card"><p class="eyebrow">Kindly respond</p><h2>Will you join us?</h2><p>Your presence would mean the world to us. Please let us know.</p><form id="rsvpForm"><fieldset><legend>Attendance</legend><label class="choice"><input type="radio" name="attendance" value="Attending" checked><span>Joyfully attending</span></label><label class="choice"><input type="radio" name="attendance" value="Unable to attend"><span>Unable to attend</span></label></fieldset><label class="guest-label" for="guestCount">Number of guests</label><select id="guestCount" name="guestCount"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select><button class="button button-primary" type="submit">Send RSVP on WhatsApp</button></form></div></section>
+    <section class="section-shell contact-section" id="contact"><div class="section-heading"><p class="eyebrow">We are here to help</p><h2>Need a little help?</h2><p>For directions or any assistance on the day, please reach out to our family coordinators.</p></div><div class="contact-grid" id="contactGrid"></div></section>
+    <footer class="footer section-shell"><div class="footer-ornament">✦</div><p class="eyebrow">With love & duas</p><h2>We cannot wait to celebrate with you.</h2><p id="closingNote">No boxed gifts, only your prayers.</p><p class="dua">May Allah bless this union with love, mercy, and barakah. Ameen.</p><a href="#home" class="back-top">Back to the beginning ↑</a></footer>
+  </main>
+</body>
+</html>
